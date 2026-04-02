@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+cv-demo-env/
+
+# Datasets
+BD3_original/
+BD3_selection_dataset/
+datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac files
+.DS_Store
