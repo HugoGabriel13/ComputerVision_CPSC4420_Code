@@ -13,3 +13,13 @@ __pycache__/
 
 # Mac files
 .DS_Store
+
+# Ignore all run outputs by default
+runs/
+
+# Re-include only the final model folder you want to share
+!runs/classify/
+!runs/classify/runs_bd3/
+!runs/classify/runs_bd3/baseline_yolo11n_cls4/
+!runs/classify/runs_bd3/baseline_yolo11n_cls4/weights/
+!runs/classify/runs_bd3/baseline_yolo11n_cls4/weights/best.pt
